@@ -31,9 +31,11 @@ print('To get the int value of bool value TRUE',int(boolValue1))
 print('To get the int value of bool value FALSE',int(boolValue2))
 
 #String
+#Python follows PEP8 style guide , so variables should be defined in snake case convention
 name = 'Python developer'
 singleChar = 's'
 print('To get the type of String dataType:' , type(name))
+print('Get length of the string:', len(name))
 print('To get the type of char dataType, which is also String:' , type(singleChar))
 
 #list #List is mutable, as we can change values

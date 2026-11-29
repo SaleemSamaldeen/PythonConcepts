@@ -1,15 +1,12 @@
 class ListFeature:
-    # CTRL + SHIFT + F10 to run all files
+    # CTRL + SHIFT + F10 to run
+    numbers = [45, 85, 12]
 
-    #List is mutable, as we can change values
-    numbers = list() # Initialize an empty list
+    print(f'Getting values from numbers: {numbers[0]} & {numbers[1]} & {numbers[2]}') # get values from index 0 ,1, 2
 
-    numbers.append(45) #use append to add all elements
-    numbers.append(85)
-    numbers.append(12)
-    numbers.append(93)
-    numbers.append(15)
-    numbers.append(23)
+    print(f'Getting values from numbers using negative index: {numbers[-1]} & {numbers[-2]} & {numbers[-3]}') # also from -1, -2,-3 possible
+
+    print('Getting values from numbers:', numbers[0:2])
 
     print('The minimum number is ', min(numbers))  # Default methods in list python
 
@@ -28,7 +25,7 @@ class ListFeature:
     print('The reversed numbers are', numbers.reverse())  # Default methods in list python
 
     print('The index of any particular value in the list: ',
-          numbers.index(93))  # Get index of any particular value in the list
+          numbers.index(85))  # Get index of any particular value in the list
 
     marks = [55, 90, 100, 65, 38]
     mixed = [numbers, marks]
@@ -37,12 +34,7 @@ class ListFeature:
     marks.append('python') #Append can be used to add one value at the end of list
     print('After append the values in marks: ', marks)  # Append will add value at the end of list in python
 
-    marksOfStudents = list()
-    marksOfStudents.append(22.7)
-    marksOfStudents.append(65)
-    marksOfStudents.append('allStudents')
-
-    marks.extend(marksOfStudents) #Extend can add multiple values in the list
+    marks.extend(['extend',22.7, 65]) #Extend can add multiple values in the list
     print('After extending the values in marks: ', marks)  # Extend will add value at the end of list in python
 
     marks.insert(2, 95)
