@@ -6,3 +6,5 @@ class TupleFeatures:
      print( 'Total no of repeated values in tuple: ',noOfStudents.count(7))
 
      print('Get the index of any number in Tuple: ', noOfStudents.index(4))
+
+     print(f"get value from tuples: {noOfStudents[6]}")
